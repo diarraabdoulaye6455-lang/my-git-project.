@@ -3,3 +3,4 @@
 
 ## Изменения
 - Добавлено описание проекта
+Ajout d'une mise à jour via Git
